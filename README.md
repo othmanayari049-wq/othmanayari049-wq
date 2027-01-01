@@ -1,51 +1,68 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/hero-dark.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/hero-light.svg" width="100%" alt="Mohamed Othman Ayari. Machine learning for imaging, medicine and robots."></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/terminal-phone.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/terminal.svg" width="100%" alt="Mohamed Othman Ayari, Computer Engineering Student at Qatar University, Doha. Builds AI, robots, circuits and apps. Open to internships and research."></picture>
 
-I study Computer Engineering at Qatar University in Doha, in the Honors Program, and graduate in 2028. My projects ask when a model can be trusted, and I publish the results that went wrong next to the ones that worked.
+I'm a **Computer Engineering student at Qatar University**. I work across the whole machine: logic and circuits, embedded boards, robots, AI, and the web and mobile apps on top.
 
-I am open to research collaborations and internships.
+**[LinkedIn](https://www.linkedin.com/in/mohamed-a-a3286b260/)** &nbsp;·&nbsp; **[Email](mailto:ma2407342@qu.edu.qa)** &nbsp;·&nbsp; open to internships and research
 
-**[Portfolio](https://othmanayari049-wq.github.io/othmanayari049-wq/)** &nbsp;·&nbsp; **[Résumé](https://othmanayari049-wq.github.io/othmanayari049-wq/resume.html)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/mohamed-a-a3286b260/)** &nbsp;·&nbsp; **[Email](mailto:ma2407342@qu.edu.qa)**
+## `$ ./othman --show-architecture`
 
-## Selected work
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/board-phone.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/board.svg" width="100%" alt="Circuit board with a central chip labelled Othman, Computer Engineering, wired to six areas: AI and vision, robotics, embedded, software, digital logic, and microscopy and RF."></picture>
+
+## `$ ls projects/ --featured`
 
 <a href="https://othmanayari049-wq.github.io/hannibal-demo/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/hannibal-dark.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/hannibal-light.svg" width="410" alt="HANNIBAL: what can a damaged robot still do? Break one in simulation and watch it adapt."></picture></a>
+<a href="https://othmanayari049-wq.github.io/LumiLogic/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/logic-dark.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/logic-light.svg" width="410" alt="LumiLogic: a digital logic lab in the browser, with gates, state machines, memory and VHDL."></picture></a>
 <a href="https://github.com/othmanayari049-wq/ecg-doubt-study"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/ecg-dark.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/ecg-light.svg" width="410" alt="Doubtful ECGs: when a report says possible infarct, can a neural network settle the doubt?"></picture></a>
-<a href="https://github.com/othmanayari049-wq/4dstem-dose-shortcut"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/dose-dark.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/dose-light.svg" width="410" alt="The dose shortcut: models meant to recognise a material can learn its electron dose instead."></picture></a>
+<a href="https://github.com/othmanayari049-wq/SkyAbove"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/sky-dark.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/sky-light.svg" width="410" alt="SkyAbove: which aircraft are flying around you now? Live data on a radar-style map."></picture></a>
 <a href="https://othmanayari049-wq.github.io/reveal-em-poc/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/reveal-dark.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/reveal-light.svg" width="410" alt="REVEAL-EM: recovering 18 hidden electron microscope settings from simulated images."></picture></a>
-<a href="https://github.com/othmanayari049-wq/food-reserve-rationing"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/food-dark.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/food-light.svg" width="410" alt="Food reserves: imports are cut and nobody knows for how long. Should rationing start early?"></picture></a>
+<a href="https://github.com/othmanayari049-wq/4dstem-dose-shortcut"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/dose-dark.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/dose-light.svg" width="410" alt="The dose shortcut: models meant to recognise a material can learn its electron dose instead."></picture></a>
 <a href="https://github.com/othmanayari049-wq/ChromaGuard-Qatar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/chroma-dark.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/chroma-light.svg" width="410" alt="ChromaGuard: corrects colour for self-driving labs and flags the wells they should not trust."></picture></a>
+<a href="https://github.com/othmanayari049-wq/food-reserve-rationing"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/food-dark.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/profile-readme/assets/profile/food-light.svg" width="410" alt="Food reserves: imports are cut and nobody knows for how long. Should rationing start early?"></picture></a>
 
-## What the studies found
+## `$ tree projects/`
 
-- **Doubtful ECGs**: On 414 patients with an uncertain report, the network reached an AUC of 0.78, against 0.63 for the coded report. Moved to another hospital without retraining, it dropped to 0.71. [Data and code, DOI 10.5281/zenodo.25690723](https://doi.org/10.5281/zenodo.25690723)
-- **The dose shortcut**: With meaningless labels and a 2× dose difference, a classifier scored 1.00. After the doses were swapped, it scored 0.00. [Data and code, DOI 10.5281/zenodo.25653819](https://doi.org/10.5281/zenodo.25653819)
-- **Food reserves**: Over 35 real port disruptions, early rationing lowered the sum of squared weekly shortages by 17% with an 8-week reserve. [Data and code](https://github.com/othmanayari049-wq/food-reserve-rationing)
-- **Sharing stock**: In simulation, food distributors gained most from sharing when only one of them was short of supply. [Data and code](https://github.com/othmanayari049-wq/ZAD-ALKHALEEJ)
+**Robotics and embedded**
+- [HANNIBAL](https://othmanayari049-wq.github.io/hannibal-demo/): failure recovery for robots, in simulation
+- [EngiBench OpenLab](https://github.com/othmanayari049-wq/EngiBench-OpenLab): plot and record live sensor data from Arduino, ESP32 or a phone
+- AirSense-R: testing and data analysis for Qatar University's air quality robot
+- ROS 2 navigation: TurtleBot3 mapping and path planning in Gazebo
+- ESP32-CAM tracker: a wireless pan-and-tilt camera that follows objects
+- Raspberry Pi Zero W: a headless web server and its own Wi-Fi access point
 
-<sub>None of these studies is peer reviewed yet. The ECG work is for research only and is not a medical device. The two food studies and ChromaGuard were done with co-authors, and REVEAL-EM with a team.</sub>
+**Digital logic**
+- [LumiLogic](https://othmanayari049-wq.github.io/LumiLogic/): gates, state machines, memory, timing and VHDL in the browser
+- [Factorial Lab](https://github.com/othmanayari049-wq/factorial-lab-website): a circuit editor with fault injection and a factorial processor
 
-## Also built
+**AI and vision**
+- [QadamCare AI](https://github.com/othmanayari049-wq/QadamCareAI): thermal and RGB foot-image analysis, a prototype for clinicians to review
+- [RoadWatch Qatar AI](https://github.com/othmanayari049-wq/RoadWatch-Qatar-AI): road damage inspection with a review dashboard
+- [ChromaGuard](https://github.com/othmanayari049-wq/ChromaGuard-Qatar): colour correction and fault detection for self-driving labs
+- [BenchMind AI](https://github.com/othmanayari049-wq/BenchMind-AI): debugs electronics from photos, firmware, datasheets and logs
+- [HF-Watch-AI](https://github.com/othmanayari049-wq/HF-Watch-AI): heart rate variability analysis from ECG
 
-- **[QadamCare AI](https://github.com/othmanayari049-wq/QadamCareAI)**: thermal and RGB foot-image analysis, a research prototype for clinicians to review
-- **[RoadWatch Qatar AI](https://github.com/othmanayari049-wq/RoadWatch-Qatar-AI)**: road damage inspection with a YOLO adapter, FastAPI and a review dashboard
-- **[SkyAbove](https://github.com/othmanayari049-wq/SkyAbove)**: a live map of the aircraft flying around you
-- **[LumiLogic](https://othmanayari049-wq.github.io/LumiLogic/)**: a digital logic lab that runs in the browser
-- **[BenchMind AI](https://github.com/othmanayari049-wq/BenchMind-AI)**: debugging help for electronics, from photos, firmware, datasheets and logs
+**Software**
+- realX: a student discounts app, [web](https://github.com/othmanayari049-wq/realX), [mobile](https://github.com/othmanayari049-wq/realX-mobile) and [backend](https://github.com/othmanayari049-wq/realX-backend)
+- [SkyAbove](https://github.com/othmanayari049-wq/SkyAbove): live aircraft tracking with Next.js and FastAPI
+- [Hospital System](https://github.com/othmanayari049-wq/Hospital-System): a layered Java 17 application with tests and a dashboard
 
-## Experience
+**Research**
+- [Doubtful ECGs](https://github.com/othmanayari049-wq/ecg-doubt-study): AUC 0.78 against 0.63 for the coded report, on 414 patients ([DOI](https://doi.org/10.5281/zenodo.25690723))
+- [The dose shortcut](https://github.com/othmanayari049-wq/4dstem-dose-shortcut): a classifier that fell from 1.00 to 0.00 once electron doses were swapped ([DOI](https://doi.org/10.5281/zenodo.25653819))
+- [REVEAL-EM](https://github.com/othmanayari049-wq/REVEAL-EM-Scientific): electron microscope calibration from camera images
+- [Food reserves](https://github.com/othmanayari049-wq/food-reserve-rationing) and [ZAD ALKHALEEJ](https://github.com/othmanayari049-wq/ZAD-ALKHALEEJ): food supply under import disruption
+- [clawbio-lab](https://github.com/othmanayari049-wq/clawbio-lab): ancestry-aware genetics analysis that anyone can rerun
 
-- **CloudiaSys**, AI Software Engineering Intern, 2026 to present
-- **Qatar University, College of Engineering**, Research Intern, summer 2026
-- **realX.qa**, Application Developer, 2026
+<sub>The studies are not peer reviewed yet, and the health projects are research prototypes, not medical devices. realX, ChromaGuard, REVEAL-EM, clawbio-lab and the food studies are team or co-authored work.</sub>
 
-Dean's List, 2025 and 2026.
+## `$ git log --author=othman --work`
 
-## Tools
+```text
+* 2026 - now    AI Software Engineering Intern    CloudiaSys
+* summer 2026   Research Intern                   Qatar University
+* 2026          Application Developer             realX.qa
+* 2025, 2026    Dean's List                       Qatar University
+```
 
-- **Machine learning**: Python, PyTorch, OpenCV, CUDA
-- **Software**: TypeScript, React, React Native, Angular, FastAPI, Spring Boot, Firebase, Docker
-- **Robotics and hardware**: ROS 2, Gazebo, Navigation2, ESP32, Arduino, Raspberry Pi, C++
-
-## A year of commits
+## `$ ./snake --eat contributions`
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake moving across my GitHub contribution graph"></picture>
