@@ -63,6 +63,6 @@ I'm a **Computer Engineering student at Qatar University**. I work across the wh
 * 2025, 2026    Dean's List                       Qatar University
 ```
 
-## `$ ./snake --eat contributions`
+## `$ git log --graph --since="1 year ago"`
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake moving across my GitHub contribution graph"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/output/contributions-dark.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/output/contributions-light.svg" width="100%" alt="My GitHub contribution graph for the last year, in blue"></picture>
