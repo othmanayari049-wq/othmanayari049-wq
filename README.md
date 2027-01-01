@@ -57,7 +57,7 @@ I'm a **Computer Engineering student at Qatar University**. I work across the wh
 ## `$ git log --author=othman --work`
 
 ```text
-* 2026 - now    AI Software Engineering Intern    CloudiaSys
+* 2026 - now    AI Software Engineering Intern
 * summer 2026   Research Intern                   Qatar University
 * 2026          Application Developer             realX.qa
 * 2025, 2026    Dean's List                       Qatar University
