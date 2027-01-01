@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/main/assets/profile/terminal-phone.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/main/assets/profile/terminal.svg" width="100%" alt="Mohamed Othman Ayari, Computer Engineering Student at Qatar University, Doha. Builds AI, robots, circuits and apps. Open to internships and research."></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/main/assets/profile/header-phone.svg"><img src="https://raw.githubusercontent.com/othmanayari049-wq/othmanayari049-wq/main/assets/profile/header.svg" width="100%" alt="Mohamed Othman Ayari, Computer Engineering Student at Qatar University, Doha. Builds AI, robots, circuits and apps. Open to internships and research."></picture>
 
 I'm a **Computer Engineering student at Qatar University**. I work across the whole machine: logic and circuits, embedded boards, robots, AI, and the web and mobile apps on top.
 

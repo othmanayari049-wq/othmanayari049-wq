@@ -11,7 +11,7 @@ CURRENT FOCUS
 - Open to research collaborations, internships, and engineering opportunities in Qatar and internationally.
 
 EXPERIENCE
-- AI Software Engineering Intern at CloudiaSys (2026-present): works on AI-enabled web features connecting Angular, Spring Boot, FastAPI, and Gemini-based workflows, including multilingual French/English support and end-to-end debugging.
+- AI Software Engineering Intern (2026-present): works on AI-enabled web features connecting Angular, Spring Boot, FastAPI, and Gemini-based workflows, including multilingual French/English support and end-to-end debugging.
 - Research Intern at Qatar University College of Engineering (Summer 2026): supported AirSense-R, an air-quality monitoring robot, and HandOsteoNet, a hand and musculoskeletal health-assessment research system, through development, testing, integration, and data analysis. Proposed future AirSense-R autonomy work covers ROS 2, LiDAR, navigation, mapping, location-aware environmental readings and dashboards; full autonomy has not been demonstrated.
 - Application Developer at realX.qa (2026): contributed to a Qatar-focused student discount, rewards, and cashback platform.
 
